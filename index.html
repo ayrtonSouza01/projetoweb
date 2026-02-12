@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Primeiro Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+    <h1 id="titulo">Bem Vindo ao exemplo de HTML</h1>
+    <nav>
+        <ul>
+
+            <li><a href="#sobre">sobre</a></li>
+            <li><a href="#Servicos">Serviços</a></li>
+            <li><a href="#Contatos">Contatos</a></li>
+        </ul>
+    </nav>
+    </header>
+
+    <main>
+        <section id="Sobre">
+            <h2 class="caixa">sobre nós</h2>
+            <p ba>Somos devs dedicados no aprendizado de desenvolvimento web </p>
+            <img src="https://tse4.mm.bing.net/th/id/OIP.0AzqM5cR_UU5IsJZJ_eY4wHaEJ?rs=1&pid=ImgDetMain&o=7&rm=3" alt="">
+        </section>
+
+         <section id="Servicos">
+            <h2 class="caixa">Serviços</h2>
+            <ul>
+                <li><a href="desevolvimento de software">desevolvimento de software</a></li>
+                <li><a href="Consultoria e Desevolvimento de pessoa">Consultoria e Desevolvimento de pessoa</a></li>
+                <li > <a href="desevolvendo de Pagina de lineage">desevolvendo de Pagina de lineage </a></li>
+            </ul>
+            <img src="" alt="">
+        </section>
+
+        <section id="Contatos">
+            <h2>Fale Conosco</h2>
+            <form action="">
+                <label for="Nome">Nome</label>
+                <input type="text" id="Nome" name="nome"/>
+                <label for="Email">Email</label>
+                <input type="email" id="email" name="email"/>
+                <label for="Assunto">Assunto</label>
+                <select id="Assunto" name="Assunto" required>
+                    <option value=""desabled selected>Escolha um Assunto</option>
+                    <option value="" orcamento>orcamento </option>
+                    <option value=""suporte>suporte</option>
+                    <option value="parceria">parceria</option>
+                    <option value="outros" outros>outros</option>
+                </select>
+
+                    <label for="mensagem">mensagem</label>
+                    <textarea id="mensagem" name="mensagem" rows="4" placeholder="sua mensagem"></textarea>
+                    <label class="checkbox-label"></label>
+                    <input type="checkbox" id="termos" name="termos">
+                    aceitos os <a href="#" style="color: #00bcd4;text-decoration: underline;">termos de usos</a>
+                    <label for="">
+                        <button type="submit">enviar</button>
+                    </label>
+            </form>
+        </section>        
+    </main>
+    <footer>
+        <p id="rodape">&copy;<span id="ano">2026</span>
+            exemplo HTML. Todos os direitos autorais</p>
+    </footer>
+    <script src="scripts.js"></script>
+
+</body>
+</html>
+
